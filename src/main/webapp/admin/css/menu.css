@@ -1,0 +1,331 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #E6EEF5; /* Soft blue-grey */
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ---------------------------------------
+   TOP MENU
+---------------------------------------- */
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: #2C3E50; /* Dark premium blue */
+}
+
+.menu > li {
+    float: left;
+    position: relative;
+}
+
+.menu > li > a {
+    display: block;
+    padding: 14px 20px;
+    color: white; /* FIXED */
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menu > li > a:hover {
+    background: #1A252F; /* Slightly darker hover */
+}
+
+/* ---------------------------------------
+   DROPDOWN
+---------------------------------------- */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 48px;
+    left: 0;
+    background: #2C3E50;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 170px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 9999; /* Makes it appear above content */
+}
+
+.dropdown-content li a {
+    padding: 12px 14px;
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-content li a:hover {
+    background: #1A252F;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Clear floating elements */
+.menu::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ---------------------------------------
+   FORM CONTAINER (Smaller & Cleaner)
+---------------------------------------- */
+.form-container {
+    width: 520px; /* Smaller, looks elegant */
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+}
+
+/* Form title */
+.form-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2C3E50;
+}
+
+/* Labels */
+.form-container label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #2C3E50;
+}
+
+/* Input fields */
+.form-container input[type=text],
+.form-container input[type=password],
+.form-container input[type=number] {
+    width: 100%;
+    height: 42px;
+    padding-left: 10px;
+    border-radius: 10px;
+    border: 1px solid #B5C2D1;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.form-container input[type=text]:focus,
+.form-container input[type=password]:focus,
+.form-container input[type=number]:focus {
+    border-color: #2C3E50;
+    box-shadow: 0 0 5px rgba(44,62,80,0.3);
+    outline: none;
+}
+
+/* Submit button */
+.form-container input[type=submit] {
+    width: 200px;              /* smaller button */
+    height: 45px;
+    background: #2C3E50;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.2s;
+
+    display: block;            /* center button */
+    margin: 20px auto 0 auto;  /* top:20px, left/right:auto */
+}
+
+
+.form-container input[type=submit]:hover {
+    background: #1F2E3A;
+}
+
+/* Caption messages */
+.form-container .alert-msg {
+    text-align: center;
+    color: red;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+
+/* =======================================
+   GLOBAL DROPDOWN STYLE (MATCH INPUT BOX)
+   ======================================= */
+select {
+    width: 100%;
+    height: 42px;
+    padding-left: 10px;
+    border-radius: 10px;
+    border: 1px solid #B5C2D1;
+    background: #ffffff;
+    font-size: 15px;
+    color: #2C3E50;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Focus effect (same as textboxes) */
+select:focus {
+    border-color: #2C3E50;
+    box-shadow: 0 0 5px rgba(44,62,80,0.3);
+    outline: none;
+}
+
+/* ---------------------------------------
+   OWNER LIST TABLE STYLING
+---------------------------------------- */
+
+.table-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+}
+
+.table-container h2 {
+    text-align: center;
+    color: #2C3E50;
+    margin-bottom: 20px;
+}
+
+/* Main table */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Header */
+.styled-table thead tr {
+    background-color: #2C3E50;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+}
+
+.styled-table th,
+.styled-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #dce3eb;
+}
+
+/* Alternating row colors */
+.styled-table tbody tr:nth-child(even) {
+    background-color: #F3F7FA;
+}
+
+/* Hover effect */
+.styled-table tbody tr:hover {
+    background-color: #E4EDF5;
+    transition: 0.2s;
+}
+
+/* Buttons inside table */
+.action-btn {
+    padding: 6px 14px;
+    background: #2C3E50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    background: #1A252F;
+}
+
+/* Delete button style */
+.action-btn.delete {
+    background: #C0392B;
+}
+
+.action-btn.delete:hover {
+    background: #962D22;
+}
+
+
+/* ============================
+   USER ACCESS LIST TABLE STYLE
+   ============================ */
+
+.user-container {
+    width: 70%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: separate;   /* proper spacing */
+    border-spacing: 20px 10px;   /* column & row spacing */
+    font-size: 18px;
+}
+
+.user-table th {
+    background-color: #2C3E50;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    border-radius: 5px;
+}
+
+.user-table td {
+    padding: 10px 5px;
+}
+
+.user-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.user-table tr:hover {
+    background-color: #e8f4ff;
+    cursor: pointer;
+}
+
+/* ---------------------------------------
+   DATE INPUT (matches textbox styling)
+---------------------------------------- */
+.form-container input[type=date] {
+    width: 100%;
+    height: 42px;
+    padding-left: 10px;
+    border-radius: 10px;
+    border: 1px solid #B5C2D1;
+    font-size: 15px;
+    background: #ffffff;
+    color: #2C3E50;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+/* Focus effect same as all fields */
+.form-container input[type=date]:focus {
+    border-color: #2C3E50;
+    box-shadow: 0 0 5px rgba(44,62,80,0.3);
+    outline: none;
+}
+
+/* Calendar icon styling (Chrome/Edge) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    filter: opacity(70%);
+}
+
+
